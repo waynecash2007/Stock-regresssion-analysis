@@ -1,0 +1,5 @@
+{
+  "name": "Stock Regression Predictor",
+  "description": "A stock prediction application focusing on HK and US markets. Trains 10 different models (including Neural Networks and Regression) to forecast next week's prices.",
+  "requestFramePermissions": []
+}
